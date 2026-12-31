@@ -1,179 +1,343 @@
 
-/* Reset */
+/* RESET */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Body */
+/* BODY */
 body {
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #e0c3fc, #8ec5fc);
-    color: #333;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background:
+        radial-gradient(ellipse at 15% 20%, #30205e 0%, transparent 40%),
+        radial-gradient(ellipse at 85% 75%, #152e55 0%, transparent 40%),
+        #090d1b;
+    color: #ffffff;
     min-height: 100vh;
 }
 
-/* Header */
-header {
+/* HEADER */
+.hero {
     text-align: center;
-    padding: 50px 20px 35px;
+    padding: 75px 20px 45px;
 }
 
-header h1 {
-    font-size: 38px;
-    color: #29245c;
-    margin-bottom: 12px;
-}
-
-header p {
-    font-size: 17px;
-    color: #514b70;
-}
-
-/* Pricing Container */
-.pricing-container {
-    display: flex;
-    justify-content: center;
-    align-items: stretch;
-    gap: 30px;
-    flex-wrap: wrap;
-    padding: 30px 20px 60px;
-}
-
-/* Pricing Cards */
-.pricing-card {
-    background-color: white;
-    width: 290px;
-    padding: 35px 25px;
-    text-align: center;
-    border-radius: 18px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
-    position: relative;
-    transition: transform 0.3s, box-shadow 0.3s;
-}
-
-/* Card Hover */
-.pricing-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
-}
-
-/* Card Heading */
-.pricing-card h2 {
-    font-size: 23px;
-    margin-bottom: 20px;
-    color: #29245c;
-}
-
-/* Price */
-.pricing-card h3 {
-    font-size: 32px;
-    color: #6c48c5;
-    margin-bottom: 15px;
-}
-
-.pricing-card h3 span {
-    font-size: 14px;
-    color: #777;
-    font-weight: normal;
-}
-
-/* Description */
-.pricing-card p {
-    color: #777;
+.tag {
+    display: inline-block;
+    color: #c2a6ff;
+    background: rgba(155, 110, 255, 0.12);
+    border: 1px solid rgba(180, 140, 255, 0.3);
+    padding: 9px 20px;
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
     margin-bottom: 25px;
 }
 
-/* Features */
+.hero h1 {
+    font-size: 48px;
+    font-weight: 750;
+    margin-bottom: 15px;
+    letter-spacing: -1px;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, #b58aff, #55d6ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: #a6abc0;
+    font-size: 16px;
+}
+
+/* PRICING SECTION */
+.pricing-container {
+    max-width: 1150px;
+    margin: 35px auto 60px;
+    padding: 0 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* PRICING CARD */
+.pricing-card {
+    position: relative;
+    flex: 1;
+    min-width: 260px;
+    max-width: 340px;
+
+    padding: 35px 28px;
+    border-radius: 22px;
+
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+
+    transition: transform 0.35s ease,
+                border-color 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.pricing-card:hover {
+    transform: translateY(-12px);
+}
+
+/* PLAN ICON */
+.plan-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 16px;
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+/* PLAN TYPE */
+.plan-type {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+/* PLAN TITLE */
+.pricing-card h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+/* DESCRIPTION */
+.plan-description {
+    color: #a7acc0;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+}
+
+/* PRICE */
+.price {
+    font-size: 43px;
+    font-weight: bold;
+    margin: 25px 0;
+    color: #ffffff;
+}
+
+.currency {
+    font-size: 25px;
+    vertical-align: top;
+}
+
+.price small {
+    font-size: 13px;
+    font-weight: normal;
+    color: #9da4bb;
+}
+
+/* DIVIDER */
+.line {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.12);
+    margin-bottom: 25px;
+}
+
+/* FEATURES */
+.pricing-card h3 {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #e4e6f2;
+}
+
 .pricing-card ul {
     list-style: none;
-    text-align: left;
     margin-bottom: 30px;
 }
 
 .pricing-card li {
+    color: #b9bed0;
+    font-size: 14px;
     padding: 10px 0;
-    border-bottom: 1px solid #eee;
-    color: #444;
-    font-size: 15px;
 }
 
-/* Buttons */
-.pricing-card button {
-    background: linear-gradient(135deg, #7654d6, #4932a8);
-    color: white;
-    border: none;
-    padding: 13px 25px;
-    border-radius: 25px;
-    font-size: 15px;
+/* BUTTON */
+.plan-button {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+
+    padding: 14px 12px;
+    border-radius: 12px;
+
+    font-size: 14px;
     font-weight: bold;
-    cursor: pointer;
-    width: 100%;
-    transition: 0.3s;
+    color: white;
+
+    transition: 0.3s ease;
 }
 
-.pricing-card button:hover {
-    background: #302078;
-}
-
-/* Basic Card */
+/* BASIC THEME */
 .basic {
-    border-top: 6px solid #42a5f5;
+    border-top: 3px solid #50d9b2;
 }
 
-/* Standard Card */
+.basic .plan-icon {
+    background: rgba(80, 217, 178, 0.15);
+}
+
+.basic .plan-type {
+    color: #50d9b2;
+}
+
+.basic .price {
+    color: #50d9b2;
+}
+
+.basic .plan-button {
+    background: #176e5c;
+}
+
+.basic .plan-button:hover {
+    background: #20977c;
+}
+
+/* STANDARD THEME */
 .standard {
-    border-top: 6px solid #8e5de7;
-    transform: scale(1.05);
+    border: 1px solid #9a74ff;
+    background: linear-gradient(
+        160deg,
+        rgba(119, 76, 220, 0.18),
+        rgba(255, 255, 255, 0.045)
+    );
 }
 
 .standard:hover {
-    transform: scale(1.05) translateY(-10px);
+    box-shadow: 0 15px 45px rgba(145, 95, 255, 0.2);
 }
 
-/* Premium Card */
-.premium {
-    border-top: 6px solid #f0a43c;
+.standard .plan-icon {
+    background: rgba(154, 116, 255, 0.2);
 }
 
-/* Popular Label */
+.standard .plan-type {
+    color: #b18bff;
+}
+
+.standard .price {
+    color: #b18bff;
+}
+
+.standard .plan-button {
+    background: linear-gradient(90deg, #8152e8, #a36bff);
+}
+
+.standard .plan-button:hover {
+    background: linear-gradient(90deg, #a36bff, #8152e8);
+}
+
+/* POPULAR BADGE */
 .popular {
     position: absolute;
-    top: -15px;
+    top: -14px;
     right: 20px;
-    background-color: #8e5de7;
+
+    background: linear-gradient(90deg, #9561f5, #c17cff);
     color: white;
-    padding: 6px 15px;
+
+    padding: 7px 13px;
     border-radius: 20px;
-    font-size: 11px;
+
+    font-size: 10px;
     font-weight: bold;
+    letter-spacing: 1px;
 }
 
-/* Footer */
-footer {
+/* PREMIUM THEME */
+.premium {
+    border-top: 3px solid #ffbd65;
+}
+
+.premium .plan-icon {
+    background: rgba(255, 189, 101, 0.15);
+}
+
+.premium .plan-type {
+    color: #ffbd65;
+}
+
+.premium .price {
+    color: #ffbd65;
+}
+
+.premium .plan-button {
+    background: linear-gradient(90deg, #b77829, #e8a84e);
+}
+
+.premium .plan-button:hover {
+    background: linear-gradient(90deg, #e8a84e, #b77829);
+}
+
+/* BOTTOM SECTION */
+.bottom-text {
     text-align: center;
-    background-color: #29245c;
-    color: white;
-    padding: 20px;
+    padding: 20px 20px 65px;
+}
+
+.bottom-text h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+    color: #e6d8ff;
+}
+
+.bottom-text p {
+    color: #9da4bb;
     font-size: 14px;
 }
 
-/* Responsive Design */
-@media (max-width: 950px) {
-    .standard {
-        transform: none;
+/* FOOTER */
+footer {
+    background: rgba(255, 255, 255, 0.04);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+    padding: 23px;
+    color: #9da4bb;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 850px) {
+    .hero h1 {
+        font-size: 38px;
     }
 
-    .standard:hover {
-        transform: translateY(-10px);
+    .pricing-container {
+        max-width: 750px;
+    }
+
+    .pricing-card {
+        flex: 0 1 310px;
     }
 }
 
 @media (max-width: 600px) {
+    .hero {
+        padding: 50px 15px 25px;
+    }
 
-    header h1 {
-        font-size: 28px;
+    .hero h1 {
+        font-size: 32px;
     }
 
     .pricing-container {
@@ -183,6 +347,10 @@ footer {
 
     .pricing-card {
         width: 100%;
-        max-width: 340px;
+        max-width: 360px;
+    }
+
+    .bottom-text h2 {
+        font-size: 21px;
     }
 }
