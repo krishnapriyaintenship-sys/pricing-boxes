@@ -1,0 +1,188 @@
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e0c3fc, #8ec5fc);
+    color: #333;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 50px 20px 35px;
+}
+
+header h1 {
+    font-size: 38px;
+    color: #29245c;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 17px;
+    color: #514b70;
+}
+
+/* Pricing Container */
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 30px 20px 60px;
+}
+
+/* Pricing Cards */
+.pricing-card {
+    background-color: white;
+    width: 290px;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    position: relative;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Card Hover */
+.pricing-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Card Heading */
+.pricing-card h2 {
+    font-size: 23px;
+    margin-bottom: 20px;
+    color: #29245c;
+}
+
+/* Price */
+.pricing-card h3 {
+    font-size: 32px;
+    color: #6c48c5;
+    margin-bottom: 15px;
+}
+
+.pricing-card h3 span {
+    font-size: 14px;
+    color: #777;
+    font-weight: normal;
+}
+
+/* Description */
+.pricing-card p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* Features */
+.pricing-card ul {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.pricing-card li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    color: #444;
+    font-size: 15px;
+}
+
+/* Buttons */
+.pricing-card button {
+    background: linear-gradient(135deg, #7654d6, #4932a8);
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.pricing-card button:hover {
+    background: #302078;
+}
+
+/* Basic Card */
+.basic {
+    border-top: 6px solid #42a5f5;
+}
+
+/* Standard Card */
+.standard {
+    border-top: 6px solid #8e5de7;
+    transform: scale(1.05);
+}
+
+.standard:hover {
+    transform: scale(1.05) translateY(-10px);
+}
+
+/* Premium Card */
+.premium {
+    border-top: 6px solid #f0a43c;
+}
+
+/* Popular Label */
+.popular {
+    position: absolute;
+    top: -15px;
+    right: 20px;
+    background-color: #8e5de7;
+    color: white;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #29245c;
+    color: white;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 950px) {
+    .standard {
+        transform: none;
+    }
+
+    .standard:hover {
+        transform: translateY(-10px);
+    }
+}
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .pricing-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pricing-card {
+        width: 100%;
+        max-width: 340px;
+    }
+}
